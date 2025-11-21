@@ -9,20 +9,20 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: const PaginationExample(),
+      home: const Main(),
       debugShowCheckedModeBanner: false,
     );
   }
 }
 
-class PaginationExample extends StatefulWidget {
-  const PaginationExample({super.key});
+class Main extends StatefulWidget {
+  const Main({super.key});
 
   @override
-  State<PaginationExample> createState() => _PaginationExampleState();
+  State<Main> createState() => _MainState();
 }
 
-class _PaginationExampleState extends State<PaginationExample> {
+class _MainState extends State<Main> {
   late PageController _pageController;
 
   Color randomColor = Colors.white;
